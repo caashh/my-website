@@ -1,13 +1,60 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>myproject</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Галерея артефактов — интерактивный сайт-портфолио</title>
+  <meta name="description" content="Интерактивная галерея артефактов: добавление карточек, фильтрация, избранное, тёмная тема.">
+  <meta name="keywords" content="галерея, артефакты, JavaScript, портфолио, веб-разработка">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Галерея артефактов">
+  <meta property="og:description" content="Интерактивная галерея с фильтрацией и избранным.">
+  <meta property="og:image" content="/images/artifact-1.webp">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Галерея артефактов">
+  <meta name="twitter:description" content="Интерактивная галерея с фильтрацией и избранным.">
+
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Галерея артефактов</h1>
+    <button id="theme-toggle" type="button">Переключить тему</button>
+  </header>
+
+  <div id="banner" class="banner hidden" role="alert"></div>
+
+  <section class="add-form" aria-label="Форма добавления артефакта">
+    <input id="artifact-title" type="text" placeholder="Название">
+    <input id="artifact-category" type="text" placeholder="Категория">
+    <input id="artifact-image" type="url" placeholder="URL изображения">
+    <button id="add-btn" type="button">Добавить артефакт</button>
+  </section>
+
+  <section class="controls" aria-label="Поиск и счётчик">
+    <input id="search" type="search" placeholder="Поиск по названию или категории">
+    <span id="counter" class="counter">Артефактов: 0</span>
+  </section>
+
+  <nav id="category-tabs" class="tabs" aria-label="Категории"></nav>
+
+  <main id="gallery" class="gallery"></main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Закрыть">×</button>
+      <img id="modal-image" alt="">
+      <h2 id="modal-title"></h2>
+      <p id="modal-category"></p>
+    </div>
+  </div>
+  
+  <!-- В Vite скрипт подключается ИМЕННО ТАК -->
+  <script type="module" src="/src/main.js"></script>
+</body>
 </html>
