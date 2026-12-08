@@ -21,9 +21,9 @@ let bannerTimer = null;
 
 // --- НОВОЕ: Стартовые артефакты ---
 const initialArtifacts = [
-  { title: 'Древняя амфора', category: 'Керамика', image: 'images/artifact-1.webp' },
-  { title: 'Золотая монета', category: 'Металл', image: 'images/artifact-2.webp' },
-  { title: 'Старинный свиток', category: 'Тексты', image: 'images/artifact-3.webp' }
+  { title: 'Древняя амфора', category: 'Керамика', image: "C:\Users\User\Desktop\5 семак\верстка\практика11\images\artifact-1.webp" },
+  { title: 'Золотая монета', category: 'Металл', image: "C:\Users\User\Desktop\5 семак\верстка\практика11\images\artifact-2.webp" },
+  { title: 'Старинный свиток', category: 'Тексты', image: "C:\Users\User\Desktop\5 семак\верстка\практика11\images\artifact-3.webp" }
 ];
 
 function showBanner(message) {
