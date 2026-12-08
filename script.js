@@ -21,9 +21,9 @@ let bannerTimer = null;
 
 // --- НОВОЕ: Стартовые артефакты ---
 const initialArtifacts = [
-  { title: 'Золотая маска', category: 'Металл', image: "images\artifact-1.webp" },
-  { title: 'Каменная табличка', category: 'Тексты', image: "images\artifact-2.webp" },
-  { title: 'Старинный камень', category: 'Камни', image: "images\artifact-3.webp" }
+  { title: 'Золотая маска', category: 'Металл', image: "images/artifact-1.webp" },
+  { title: 'Каменная табличка', category: 'Тексты', image: "images/artifact-2.webp" },
+  { title: 'Старинный камень', category: 'Камни', image: "images/artifact-3.webp" }
 ];
 
 function showBanner(message) {
